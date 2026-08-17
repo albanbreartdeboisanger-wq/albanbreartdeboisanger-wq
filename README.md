@@ -1,4 +1,4 @@
-## Alban De Boisanger👋
+## Alban Breart👋
 
 MSc Financial Engineering student @ EPFL  
 Interested in quantitative trading, machine learning, and systematic strategies.
